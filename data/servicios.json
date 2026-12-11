@@ -1,0 +1,62 @@
+[
+  {
+    "id": "consulta-general",
+    "nombre": "Consulta veterinaria general",
+    "categoria": "consulta",
+    "etiqueta": "Consulta",
+    "precio": 40,
+    "unidad": "por consulta",
+    "imagen": "img/srv-consulta.jpg",
+    "descripcion": "Evaluación clínica preventiva y orientación médica para perros y gatos en Chiclayo."
+  },
+  {
+    "id": "peluqueria-completa",
+    "nombre": "Baño, secado y corte",
+    "categoria": "peluqueria",
+    "etiqueta": "Peluquería",
+    "precio": 30,
+    "unidad": "tarifa base",
+    "imagen": "img/srv-peluqueria.jpg",
+    "descripcion": "Higiene con productos suaves, cepillado del manto y arreglo según raza y tamaño."
+  },
+  {
+    "id": "tienda-alimentos",
+    "nombre": "Alimento y accesorios",
+    "categoria": "tienda",
+    "etiqueta": "Tienda",
+    "precio": 22,
+    "unidad": "desde",
+    "imagen": "img/srv-tienda.jpg",
+    "descripcion": "Alimento balanceado, snacks, comederos y accesorios seleccionados para tu mascota."
+  },
+  {
+    "id": "control-cachorros",
+    "nombre": "Control y orientación preventiva",
+    "categoria": "consulta",
+    "etiqueta": "Prevención",
+    "precio": 45,
+    "unidad": "por sesión",
+    "imagen": "img/gal-1.jpg",
+    "descripcion": "Seguimiento de crecimiento, hábitos alimenticios y cuidado general."
+  },
+  {
+    "id": "cuidado-felino",
+    "nombre": "Atención y manejo felino",
+    "categoria": "consulta",
+    "etiqueta": "Felinos",
+    "precio": 40,
+    "unidad": "por consulta",
+    "imagen": "img/gal-2.jpg",
+    "descripcion": "Revisión y cuidado adaptado al bienestar y tranquilidad de los gatos."
+  },
+  {
+    "id": "estetica-canina",
+    "nombre": "Arreglo de pelaje y cepillado",
+    "categoria": "peluqueria",
+    "etiqueta": "Peluquería",
+    "precio": 25,
+    "unidad": "desde",
+    "imagen": "img/gal-3.jpg",
+    "descripcion": "Cepillado profundo para reducir pelo suelto y mantener el manto ordenado."
+  }
+]

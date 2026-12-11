@@ -1,0 +1,14 @@
+{
+  "recargoPelajeLargoPorcentaje": 15,
+  "tamanos": {
+    "pequeno": { "label": "Pequeño", "multiplicador": 1.0 },
+    "mediano": { "label": "Mediano", "multiplicador": 1.35 },
+    "grande": { "label": "Grande", "multiplicador": 1.75 }
+  },
+  "servicios": [
+    { "id": "bano", "nombre": "Baño", "precioBase": 30 },
+    { "id": "corte", "nombre": "Corte", "precioBase": 25 },
+    { "id": "deslanado", "nombre": "Deslanado", "precioBase": 20 },
+    { "id": "unas", "nombre": "Uñas", "precioBase": 12 }
+  ]
+}

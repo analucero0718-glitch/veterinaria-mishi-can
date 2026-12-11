@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Veterinaria Mishi &amp; Can en Chiclayo: consultas, vacunas, desparasitación, peluquería y tienda para perros y gatos." />
+  <title>Inicio | Veterinaria Mishi &amp; Can</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Quicksand:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-inner">
+      <a href="index.html" class="marca">
+        <span class="marca-sigla">VM</span>
+        <span>Veterinaria Mishi &amp; Can</span>
+      </a>
+      <button type="button" id="btn-menu-hamburguesa" class="btn-menu" aria-expanded="false" aria-controls="nav-menu-principal">
+        Menú
+      </button>
+      <nav aria-label="Navegación principal">
+        <ul id="nav-menu-principal" class="nav-lista">
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="testimonios.html">Testimonios</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="seccion" aria-label="Presentación principal">
+      <div class="contenedor">
+        <div class="hero">
+          <div class="hero-contenido">
+            <span class="etiqueta-acento">Cuidamos a quien te cuida</span>
+            <h1>Cuidado completo para tu mascota en Chiclayo</h1>
+            <p>Consultorio veterinario, vacunación, desparasitación, peluquería y tienda para perros y gatos. Atención de lunes a sábado de 9:00 a. m. a 7:00 p. m.</p>
+            <a href="contacto.html" class="btn-primario">Agendar cita</a>
+            <a href="catalogo.html" class="btn-secundario">Ver servicios y tienda</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="tit-servicios">
+      <div class="contenedor">
+        <h2 id="tit-servicios" class="titulo-seccion">Servicios destacados</h2>
+
+        <div class="grid-categorias">
+          <article class="tarjeta">
+            <img
+              src="img/inicio-consulta.jpg"
+              alt="Revisión médica preventiva de mascota en Veterinaria Mishi &amp; Can"
+              class="foto-encuadre"
+            />
+            <div class="tarjeta-cuerpo">
+              <h3>Consultas y vacunas</h3>
+              <p>Evaluación clínica, desparasitación y orientación preventiva para perros y gatos.</p>
+              <div class="tarjeta-pie">
+                <strong>Desde S/ 25.00</strong>
+                <a href="catalogo.html?categoria=Consultas%20y%20vacunas#tit-catalogo">Explorar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img
+              src="img/inicio-peluqueria.jpg"
+              alt="Atención de estética y baño para mascotas en Chiclayo"
+              class="foto-encuadre"
+            />
+            <div class="tarjeta-cuerpo">
+              <h3>Peluquería</h3>
+              <p>Baño, corte, deslanado y uñas con tarifas según tamaño y pelaje.</p>
+              <div class="tarjeta-pie">
+                <strong>Desde S/ 30.00</strong>
+                <span>
+                  <a href="catalogo.html?categoria=Peluquer%C3%ADa#tit-catalogo">Explorar</a>
+                  ·
+                  <a href="catalogo.html#cotizador-peluqueria">Cotizar</a>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img
+              src="img/inicio-alimentos.jpg"
+              alt="Nutrición y alimento balanceado para perros y gatos"
+              class="foto-encuadre"
+            />
+            <div class="tarjeta-cuerpo">
+              <h3>Alimentos</h3>
+              <p>Alimento balanceado para perros y gatos y premios dentales.</p>
+              <div class="tarjeta-pie">
+                <strong>Desde S/ 18.00</strong>
+                <a href="catalogo.html?categoria=Alimentos#tit-catalogo">Ver tienda</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img
+              src="img/inicio-accesorios.jpg"
+              alt="Accesorios y artículos de cuidado diario para mascotas"
+              class="foto-encuadre"
+            />
+            <div class="tarjeta-cuerpo">
+              <h3>Accesorios</h3>
+              <p>Correas reforzadas, camas y rascadores para el bienestar diario.</p>
+              <div class="tarjeta-pie">
+                <strong>Desde S/ 28.00</strong>
+                <a href="catalogo.html?categoria=Accesorios#tit-catalogo">Ver tienda</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor pie-inner">
+      <p>Veterinaria Mishi &amp; Can · Chiclayo, Lambayeque (Proyecto académico — empresa ficticia).</p>
+      <a href="contacto.html">Contacto</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

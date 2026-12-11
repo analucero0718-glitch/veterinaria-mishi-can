@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Solicita tu cita de consulta, vacunación o peluquería en Veterinaria Mishi &amp; Can en Chiclayo." />
+  <title>Contacto y Citas | Veterinaria Mishi &amp; Can</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Quicksand:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-inner">
+      <a href="index.html" class="marca">
+        <span class="marca-sigla">VM</span>
+        <span>Veterinaria Mishi &amp; Can</span>
+      </a>
+      <button type="button" id="btn-menu-hamburguesa" class="btn-menu" aria-expanded="false" aria-controls="nav-menu-principal">
+        Menú
+      </button>
+      <nav aria-label="Navegación principal">
+        <ul id="nav-menu-principal" class="nav-lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="testimonios.html">Testimonios</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="seccion" aria-labelledby="tit-contacto">
+      <div class="contenedor">
+        <h1 id="tit-contacto" class="titulo-seccion">Contacto y solicitud de citas</h1>
+
+        <div class="grid-contacto">
+          <form id="form-cita-veterinaria" class="tarjeta tarjeta-cuerpo" novalidate>
+            <div class="campo">
+              <label for="nombre-dueno">Nombre del dueño</label>
+              <input
+                type="text"
+                id="nombre-dueno"
+                name="nombreDueno"
+                autocomplete="name"
+                required
+                aria-describedby="err-nombre-dueno"
+              />
+              <div id="err-nombre-dueno" class="mensaje-error" aria-live="polite"></div>
+            </div>
+
+            <div class="campo">
+              <label for="celular-dueno">Celular (9 dígitos)</label>
+              <input
+                type="tel"
+                id="celular-dueno"
+                name="celular"
+                inputmode="numeric"
+                pattern="^9\d{8}$"
+                maxlength="9"
+                autocomplete="tel"
+                required
+                aria-describedby="err-celular-dueno"
+              />
+              <div id="err-celular-dueno" class="mensaje-error" aria-live="polite"></div>
+            </div>
+
+            <div class="campo">
+              <label for="nombre-mascota">Nombre de la mascota</label>
+              <input
+                type="text"
+                id="nombre-mascota"
+                name="nombreMascota"
+                required
+                aria-describedby="err-nombre-mascota"
+              />
+              <div id="err-nombre-mascota" class="mensaje-error" aria-live="polite"></div>
+            </div>
+
+            <div class="campo">
+              <label for="especie-mascota">Especie</label>
+              <select
+                id="especie-mascota"
+                name="especie"
+                required
+                aria-describedby="err-especie-mascota"
+              >
+                <option value="">Selecciona una especie</option>
+                <option value="perro">Perro</option>
+                <option value="gato">Gato</option>
+                <option value="otra">Otra</option>
+              </select>
+              <div id="err-especie-mascota" class="mensaje-error" aria-live="polite"></div>
+            </div>
+
+            <div class="campo">
+              <label for="servicio-interes">Servicio</label>
+              <select
+                id="servicio-interes"
+                name="servicio"
+                required
+                aria-describedby="err-servicio-interes"
+              >
+                <option value="">Selecciona un servicio</option>
+                <option value="Consulta general">Consulta general</option>
+                <option value="Vacunación">Vacunación</option>
+                <option value="Desparasitación">Desparasitación</option>
+                <option value="Peluquería (baño / corte / uñas)">Peluquería (baño / corte / uñas)</option>
+                <option value="Alimentos y accesorios">Alimentos y accesorios</option>
+              </select>
+              <div id="err-servicio-interes" class="mensaje-error" aria-live="polite"></div>
+            </div>
+
+            <div class="campo">
+              <label for="fecha-deseada">Fecha deseada</label>
+              <input
+                type="date"
+                id="fecha-deseada"
+                name="fechaDeseada"
+                required
+                aria-describedby="err-fecha-deseada"
+              />
+              <div id="err-fecha-deseada" class="mensaje-error" aria-live="polite"></div>
+            </div>
+
+            <div class="campo">
+              <label for="comentarios-cita">Comentarios</label>
+              <textarea
+                id="comentarios-cita"
+                name="comentarios"
+                rows="3"
+                aria-describedby="err-comentarios-cita"
+              ></textarea>
+              <div id="err-comentarios-cita" class="mensaje-error" aria-live="polite"></div>
+            </div>
+
+            <button type="submit" class="btn-primario">Enviar solicitud de cita</button>
+            <div id="estado-formulario" class="estado-formulario" role="status" aria-live="polite"></div>
+          </form>
+
+          <aside class="tarjeta tarjeta-cuerpo">
+            <h2>Atención en Chiclayo</h2>
+            <p><strong>Ubicación:</strong> Chiclayo, Lambayeque, Perú</p>
+            <p><strong>Horario:</strong> Lunes a sábado, 9:00 a. m. – 7:00 p. m.</p>
+            <p><strong>Áreas:</strong> Consultorio, vacunación, peluquería y tienda</p>
+            <p><strong>Canal directo:</strong> <a href="https://wa.me/51900000000" target="_blank" rel="noopener noreferrer">WhatsApp de referencia</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor pie-inner">
+      <p>Veterinaria Mishi &amp; Can · Chiclayo, Lambayeque (Proyecto académico — empresa ficticia).</p>
+      <a href="index.html" class="btn-secundario">Volver al inicio</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/validacion.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Catálogo de consultas, vacunas, peluquería, alimentos y accesorios, más cotizador de peluquería en Veterinaria Mishi &amp; Can." />
+  <title>Catálogo y Cotizador | Veterinaria Mishi &amp; Can</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Quicksand:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-inner">
+      <a href="index.html" class="marca">
+        <span class="marca-sigla">VM</span>
+        <span>Veterinaria Mishi &amp; Can</span>
+      </a>
+      <button type="button" id="btn-menu-hamburguesa" class="btn-menu" aria-expanded="false" aria-controls="nav-menu-principal">
+        Menú
+      </button>
+      <nav aria-label="Navegación principal">
+        <ul id="nav-menu-principal" class="nav-lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="testimonios.html">Testimonios</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="seccion" aria-labelledby="tit-catalogo">
+      <div class="contenedor">
+        <h1 id="tit-catalogo" class="titulo-seccion">Servicios, alimentos y accesorios</h1>
+
+        <div class="filtros-grupo" role="group" aria-label="Filtrar por categoría">
+          <button type="button" class="btn-secundario activo" data-filtro-categoria="Todas" aria-pressed="true">Todas</button>
+          <button type="button" class="btn-secundario" data-filtro-categoria="Consultas y vacunas" aria-pressed="false">Consultas y vacunas</button>
+          <button type="button" class="btn-secundario" data-filtro-categoria="Peluquería" aria-pressed="false">Peluquería</button>
+          <button type="button" class="btn-secundario" data-filtro-categoria="Alimentos" aria-pressed="false">Alimentos</button>
+          <button type="button" class="btn-secundario" data-filtro-categoria="Accesorios" aria-pressed="false">Accesorios</button>
+        </div>
+
+        <div id="catalogo-aria-live" class="sr-only" aria-live="polite"></div>
+        <div id="catalogo-contenedor" class="grid-catalogo catalogo-grid-espaciado"></div>
+      </div>
+    </section>
+
+    <section id="cotizador-peluqueria" class="seccion" aria-labelledby="tit-cotizador">
+      <div class="contenedor">
+        <h2 id="tit-cotizador" class="titulo-seccion">Cotizador de peluquería</h2>
+        <p>Elige especie, tamaño y servicios para ver el estimado referencial en tabla.</p>
+
+        <form id="form-cotizador-peluqueria" class="tarjeta tarjeta-cuerpo">
+          <div class="campo">
+            <label for="cot-especie">Especie</label>
+            <select id="cot-especie" name="especie">
+              <option value="perro">Perro</option>
+              <option value="gato">Gato</option>
+              <option value="otra">Otra mascota</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="cot-tamano">Tamaño</label>
+            <select id="cot-tamano" name="tamano">
+              <option value="pequeno">Pequeño</option>
+              <option value="mediano" selected>Mediano</option>
+              <option value="grande">Grande</option>
+            </select>
+          </div>
+
+          <fieldset class="campo">
+            <legend>Servicios de peluquería</legend>
+            <label><input type="checkbox" name="servicio" value="bano" checked /> Baño</label>
+            <label><input type="checkbox" name="servicio" value="corte" /> Corte</label>
+            <label><input type="checkbox" name="servicio" value="deslanado" /> Deslanado</label>
+            <label><input type="checkbox" name="servicio" value="unas" /> Uñas</label>
+          </fieldset>
+
+          <div class="campo">
+            <label>
+              <input type="checkbox" name="pelajeLargo" />
+              Recargo por pelaje largo (+15%)
+            </label>
+          </div>
+
+          <button type="submit" class="btn-primario">Calcular cotización</button>
+        </form>
+
+        <div id="cotizador-aria-live" class="sr-only" aria-live="polite"></div>
+        <div id="resultado-cotizacion" class="tabla-wrap"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor pie-inner">
+      <p>Veterinaria Mishi &amp; Can · Chiclayo, Lambayeque (Proyecto académico — empresa ficticia).</p>
+      <a href="contacto.html">Contacto</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/catalogo.js"></script>
+  <script src="js/cotizador-peluqueria.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const params = new URLSearchParams(window.location.search);
+      const categoriaParam = params.get("categoria");
+      if (!categoriaParam) return;
+
+      const botonDestino = Array.from(document.querySelectorAll("[data-filtro-categoria]")).find(
+        (btn) => btn.dataset.filtroCategoria.toLowerCase() === categoriaParam.toLowerCase()
+      );
+      if (botonDestino) {
+        setTimeout(() => botonDestino.click(), 60);
+      }
+    });
+  </script>
+</body>
+</html>
+
+<script>
+    (function () {
+      function irDirectoACotizador() {
+        if (window.location.hash !== "#cotizador-peluqueria") return;
+        const destino = document.getElementById("cotizador-peluqueria");
+        if (!destino) return;
+
+        const cabecera = document.querySelector(".cabecera");
+        const altoCabecera = cabecera ? cabecera.offsetHeight + 16 : 84;
+        const posicionY = destino.getBoundingClientRect().top + window.scrollY - altoCabecera;
+
+        window.scrollTo({
+          top: Math.max(0, posicionY),
+          behavior: "auto"
+        });
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        setTimeout(irDirectoACotizador, 50);
+      });
+
+      window.addEventListener("load", () => {
+        irDirectoACotizador();
+        setTimeout(irDirectoACotizador, 200);
+        setTimeout(irDirectoACotizador, 500);
+      });
+    })();
+  </script>

@@ -1,0 +1,136 @@
+{
+  "productos": [
+    {
+      "id": "srv-consulta-general",
+      "nombre": "Consulta general",
+      "categoria": "Consultas y vacunas",
+      "precio": 40.00,
+      "unidad": "por consulta",
+      "especie": "Perros y gatos",
+      "imagen": "img/srv-consulta.jpg",
+      "alt": "Veterinario examinando a una mascota en consultorio",
+      "descripcion": "Evaluación clínica general, control preventivo y orientación médica en Chiclayo."
+    },
+    {
+      "id": "srv-vacuna-multiple",
+      "nombre": "Vacuna múltiple (perros)",
+      "categoria": "Consultas y vacunas",
+      "precio": 55.00,
+      "unidad": "por aplicación",
+      "especie": "Perros",
+      "imagen": "img/srv-vacuna.jpg",
+      "alt": "Aplicación de vacuna preventiva a un perro",
+      "descripcion": "Refuerzo preventivo dentro del calendario de inmunización canina."
+    },
+    {
+      "id": "srv-desparasitacion",
+      "nombre": "Desparasitación interna",
+      "categoria": "Consultas y vacunas",
+      "precio": 25.00,
+      "unidad": "por dosis",
+      "especie": "Perros y gatos",
+      "imagen": "img/srv-desparasitacion.jpg",
+      "alt": "Control preventivo de desparasitación para mascotas",
+      "descripcion": "Tratamiento preventivo según peso y edad de la mascota."
+    },
+    {
+      "id": "pel-bano-pequeno",
+      "nombre": "Baño perro pequeño",
+      "categoria": "Peluquería",
+      "precio": 35.00,
+      "unidad": "por sesión",
+      "especie": "Perros",
+      "imagen": "img/bano-pequeno.jpg",
+      "alt": "Baño e higiene para perro de tamaño pequeño",
+      "descripcion": "Baño con shampoo acorde al tipo de piel, secado y cepillado suave."
+    },
+    {
+      "id": "pel-bano-mediano",
+      "nombre": "Baño perro mediano",
+      "categoria": "Peluquería",
+      "precio": 50.00,
+      "unidad": "por sesión",
+      "especie": "Perros",
+      "imagen": "img/bano-mediano.jpg",
+      "alt": "Perro mediano limpio tras el servicio de baño",
+      "descripcion": "Limpieza completa, secado controlado y cepillado para perros medianos."
+    },
+    {
+      "id": "pel-bano-corte-grande",
+      "nombre": "Baño y corte perro grande",
+      "categoria": "Peluquería",
+      "precio": 80.00,
+      "unidad": "por sesión",
+      "especie": "Perros",
+      "imagen": "img/bano-corte-grande.jpg",
+      "alt": "Perro grande arreglado en peluquería canina",
+      "descripcion": "Baño, secado, arreglo del manto y cuidado del pelaje para razas grandes."
+    },
+    {
+      "id": "ali-perro-adulto-15kg",
+      "nombre": "Alimento perro adulto 15 kg",
+      "categoria": "Alimentos",
+      "precio": 160.00,
+      "unidad": "bolsa 15 kg",
+      "especie": "Perros",
+      "imagen": "img/alimento-perro.jpg",
+      "alt": "Bolsa de alimento balanceado para perro adulto",
+      "descripcion": "Alimento seco balanceado para el mantenimiento diario de perros adultos."
+    },
+    {
+      "id": "ali-gato-adulto-8kg",
+      "nombre": "Alimento gato adulto 8 kg",
+      "categoria": "Alimentos",
+      "precio": 120.00,
+      "unidad": "bolsa 8 kg",
+      "especie": "Gatos",
+      "imagen": "img/alimento-gato.jpg",
+      "alt": "Gato adulto junto a alimento balanceado",
+      "descripcion": "Fórmula diaria pensada para las necesidades nutricionales de gatos adultos."
+    },
+    {
+      "id": "ali-premios-dentales",
+      "nombre": "Premios dentales (paquete)",
+      "categoria": "Alimentos",
+      "precio": 18.00,
+      "unidad": "paquete",
+      "especie": "Perros",
+      "imagen": "img/premios-dentales.jpg",
+      "alt": "Snacks y premios dentales para perros",
+      "descripcion": "Snacks de uso complementario como recompensa o apoyo de higiene oral."
+    },
+    {
+      "id": "acc-correa-reforzada",
+      "nombre": "Correa reforzada",
+      "categoria": "Accesorios",
+      "precio": 28.00,
+      "unidad": "unidad",
+      "especie": "Perros",
+      "imagen": "img/acc-correa.jpg",
+      "alt": "Correa reforzada para paseos diarios",
+      "descripcion": "Correa resistente con mosquetón seguro para paseos cotidianos."
+    },
+    {
+      "id": "acc-cama-mediana",
+      "nombre": "Cama mediana",
+      "categoria": "Accesorios",
+      "precio": 75.00,
+      "unidad": "unidad",
+      "especie": "Perros y gatos",
+      "imagen": "img/acc-cama.jpg",
+      "alt": "Cama mediana cómoda para descanso de mascota",
+      "descripcion": "Espacio de descanso acolchado y lavable para perros medianos o gatos."
+    },
+    {
+      "id": "acc-rascador-gatos",
+      "nombre": "Rascador para gatos",
+      "categoria": "Accesorios",
+      "precio": 90.00,
+      "unidad": "unidad",
+      "especie": "Gatos",
+      "imagen": "img/acc-rascador.jpg",
+      "alt": "Rascador para gatos en área de tienda",
+      "descripcion": "Accesorio para el rascado natural y el entretenimiento felino en casa."
+    }
+  ]
+}

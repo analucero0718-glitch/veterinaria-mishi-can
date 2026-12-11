@@ -1,0 +1,38 @@
+{
+  "moneda": "S/",
+  "recargoPelajeLargoPorcentaje": 15,
+  "multiplicadorEspecie": {
+    "perro": 1.0,
+    "gato": 1.1,
+    "otra": 1.0
+  },
+  "tarifasPorTamano": {
+    "pequeno": {
+      "etiqueta": "Pequeño",
+      "bano": 25.00,
+      "corte": 20.00,
+      "deslanado": 15.00,
+      "unas": 10.00
+    },
+    "mediano": {
+      "etiqueta": "Mediano",
+      "bano": 35.00,
+      "corte": 25.00,
+      "deslanado": 20.00,
+      "unas": 12.00
+    },
+    "grande": {
+      "etiqueta": "Grande",
+      "bano": 50.00,
+      "corte": 35.00,
+      "deslanado": 25.00,
+      "unas": 15.00
+    }
+  },
+  "etiquetasServicios": {
+    "bano": "Baño",
+    "corte": "Corte",
+    "deslanado": "Deslanado",
+    "unas": "Corte de uñas"
+  }
+}

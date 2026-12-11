@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Conoce la historia y el cuidado cercano de Veterinaria Mishi &amp; Can para perros y gatos en Chiclayo." />
+  <title>Nosotros | Veterinaria Mishi &amp; Can</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Quicksand:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-inner">
+      <a href="index.html" class="marca">
+        <span class="marca-sigla">VM</span>
+        <span>Veterinaria Mishi &amp; Can</span>
+      </a>
+      <button type="button" id="btn-menu-hamburguesa" class="btn-menu" aria-expanded="false" aria-controls="nav-menu-principal">
+        Menú
+      </button>
+      <nav aria-label="Navegación principal">
+        <ul id="nav-menu-principal" class="nav-lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html" aria-current="page">Nosotros</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="testimonios.html">Testimonios</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="seccion" aria-labelledby="tit-nosotros">
+      <div class="contenedor">
+        <h1 id="tit-nosotros" class="titulo-seccion">Sobre Nosotros</h1>
+        <p>
+          Cuidamos la salud y el bienestar de perros y gatos en Chiclayo con trato cercano y responsable.
+        </p>
+
+        <div class="grid-nosotros">
+          <article class="tarjeta nosotros-tarjeta">
+            <h2>Nuestra historia</h2>
+            <p>
+              Veterinaria Mishi &amp; Can nació con la idea de ofrecer un espacio amable, claro y confiable
+              para las familias que consideran a sus mascotas parte de su hogar.
+            </p>
+            <p>
+              Combinamos atención preventiva, peluquería dedicada y una tienda práctica para acompañar
+              el crecimiento y bienestar diario de cada mascota.
+            </p>
+            <div class="nosotros-acciones">
+              <a href="catalogo.html" class="btn-primario">Ver catálogo</a>
+              <a href="contacto.html" class="btn-secundario">Agendar cita</a>
+            </div>
+          </article>
+
+          <figure class="tarjeta nosotros-foto">
+            <img
+              src="img/galeria-cuidado.jpg"
+              alt="Cuidado y bienestar diario de mascotas en Veterinaria Mishi y Can en Chiclayo"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor pie-inner">
+      <p>Veterinaria Mishi &amp; Can · Chiclayo, Lambayeque (Proyecto académico — empresa ficticia).</p>
+      <a href="contacto.html" class="btn-secundario">Agendar cita</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

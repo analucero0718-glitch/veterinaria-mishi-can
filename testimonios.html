@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Testimonios de ejemplo y experiencias ficticias sobre Veterinaria Mishi &amp; Can en Chiclayo." />
+  <title>Testimonios | Veterinaria Mishi &amp; Can</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Quicksand:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-inner">
+      <a href="index.html" class="marca">
+        <span class="marca-sigla">VM</span>
+        <span>Veterinaria Mishi &amp; Can</span>
+      </a>
+
+      <button type="button" id="btn-menu-hamburguesa" class="btn-menu" aria-expanded="false" aria-controls="nav-menu-principal">
+        Menú
+      </button>
+
+      <nav aria-label="Navegación principal">
+        <ul id="nav-menu-principal" class="nav-lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="testimonios.html" aria-current="page">Testimonios</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="testimonios-seccion" aria-labelledby="tit-testimonios">
+      <div class="contenedor">
+        <h1 id="tit-testimonios" class="titulo-seccion">Testimonios (ejemplos ficticios)</h1>
+        <p class="testimonios-intro">
+          Testimonios de ejemplo y carácter ficticio elaborados con fines académicos para ilustrar experiencias de atención en Chiclayo.
+        </p>
+
+        <div id="testimonios-aria-live" class="sr-only" aria-live="polite"></div>
+        <div id="carrusel-testimonios"></div>
+
+        <div class="testimonio-controles">
+          <button type="button" id="testimonio-anterior" class="btn-testimonio">
+            ← Anterior
+          </button>
+          <span id="testimonio-indicador" class="testimonio-contador">1 / 4</span>
+          <button type="button" id="testimonio-siguiente" class="btn-testimonio">
+            Siguiente →
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor pie-inner">
+      <p>Veterinaria Mishi &amp; Can · Chiclayo, Lambayeque (Proyecto académico — empresa ficticia).</p>
+      <a href="contacto.html" class="btn-secundario">Agendar cita</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
